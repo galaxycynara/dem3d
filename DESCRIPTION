@@ -1,0 +1,12 @@
+Package: dem3d
+Title: What the Package Does (One Line, Title Case)
+Version: 0.0.0.9000
+Authors@R: 
+    person("Alex", "Karman", , "alexkarman@hotmail.com", role = c("aut", "cre"))
+Description: This package has two functions. One function turns a DEM raster 
+    into a 3D stereopair. The other function turns a DEM raster into a Red/Cyan anaglyph.
+    Both functions use the terra package.# 1. Generate help pages (man/*.Rd) and update NAMESPACE
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
